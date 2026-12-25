@@ -19,8 +19,8 @@ To reverse a given string using Java.
 ## PROGRAM:
  ```
 Program to implement a Strings and Math Function using Java
-Developed by: Mukesh R
-RegisterNumber: 212224240098
+Developed by: Jeya soundhar P
+RegisterNumber: 212224040138
 ```
 
 ## SOURCE CODE:
