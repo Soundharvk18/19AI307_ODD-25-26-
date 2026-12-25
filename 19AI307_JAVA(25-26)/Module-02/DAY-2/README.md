@@ -19,8 +19,8 @@ To create a Java class ArrayOps with an instance method calculateSum() that retu
 ## PROGRAM:
  ```
 Program to implement a Methods using Java
-Developed by: Mukesh R
-RegisterNumber: 212224240098
+Developed by: Jeya soundhar P
+RegisterNumber: 212224040138
 ```
 
 ## SOURCE CODE:
