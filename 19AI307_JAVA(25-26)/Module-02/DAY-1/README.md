@@ -20,8 +20,8 @@ To create a Java class that accepts a circle’s radius and computes its area an
 ## PROGRAM:
  ```
 Program to implement a Class and Objects using Java
-Developed by: Mukesh R
-RegisterNumber: 212224240098
+Developed by: Jeya soundhar P
+RegisterNumber: 212224040138
 ```
 
 ## SOURCE CODE:
